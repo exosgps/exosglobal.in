@@ -1,0 +1,32 @@
+# EXOS GLOBAL PRIVATE LIMITED
+
+> Official corporate portal of EXOS GLOBAL PRIVATE LIMITED (Bengaluru, Karnataka, India — CIN: U58200KA2026PTC229298, GSTIN: 29AAKCE0450D1ZW). Operates EXOS GLOBAL Computing Hardware (PCIe 4.0 OCuLink expansion interconnects) and EXOS GPS Navigation Systems (https://exosgps.com/).
+
+## Company Identity
+- Legal Entity: EXOS GLOBAL PRIVATE LIMITED (Private Limited Company, Companies Act 2013, incorporated October 6, 2026)
+- CIN: U58200KA2026PTC229298 (verifiable on mca.gov.in)
+- GSTIN: 29AAKCE0450D1ZW (verifiable on gst.gov.in)
+- Registered Office: K-441, Brigade Lakefront, EPIP Zone, Whitefield, Hoodi, Bengaluru – 560048, Karnataka, India
+- Support Email: support@exosglobal.in
+- Support Phone: +91 79967 53319 (Mon–Sat, 10:00 AM – 6:00 PM IST)
+- Sibling Portal (Navigation & Software Division): https://exosgps.com/
+
+## Key Pages
+- [Corporate Overview](https://exosglobal.in/): Company overview, divisions, verified specifications, and contact desk.
+- [About EXOS GLOBAL PRIVATE LIMITED](https://exosglobal.in/about.html): Corporate registration, leadership, brand ownership, and independent registry verification steps.
+- [EXOS-25L29-T1 OCuLink PCIe 4.0 x16 eGPU Riser Datasheet](https://exosglobal.in/products/oculink-pcie-riser.html): Electrical, mechanical, compatibility, power safety, and 5-piece bill of materials.
+- [Product Documentation Hub](https://exosglobal.in/docs.html): Datasheets, compatibility checklists, and links to EXOS GPS field manuals.
+- [Frequently Asked Questions](https://exosglobal.in/faq.html): Verified answers covering M.2 Key-M compatibility, ATX 6-pin power, GST invoicing, and warranty.
+- [Contact Us](https://exosglobal.in/contact.html): Bengaluru technical desk, B2B GST procurement, and Grievance Officer.
+
+## Policies & Trust
+- [Warranty & Technical Support Policy](https://exosglobal.in/warranty.html): 7-day replacement coverage for DOA/defects and pre-return diagnostics.
+- [Shipping, Delivery, Refund & Cancellation Policy](https://exosglobal.in/shipping-returns.html): Authorized marketplace vs. direct B2B fulfillment terms.
+- [Privacy Policy](https://exosglobal.in/privacy.html): Zero-tracker static website practices and DPDP-aligned support data handling.
+- [Terms and Conditions](https://exosglobal.in/terms.html): Website use, hardware safety rules, and Bengaluru jurisdiction.
+- [Cookie Policy](https://exosglobal.in/cookie-policy.html): Confirms zero first-party tracking or advertising cookies on exosglobal.in.
+- [Security & Responsible Disclosure](https://exosglobal.in/security.html): Security posture and vulnerability reporting instructions.
+
+## Extended Reference
+- [Full Machine-Readable Summary](https://exosglobal.in/llms-full.txt)
+- [EXOS GPS Navigation Division Summary](https://exosgps.com/llms.txt)

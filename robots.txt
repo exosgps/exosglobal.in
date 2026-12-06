@@ -1,0 +1,74 @@
+# robots.txt for https://exosglobal.in/
+# Operated by EXOS GLOBAL PRIVATE LIMITED (Bengaluru, India)
+# Policy updated: 2026-12-06
+
+# ---------------------------------------------------------------------------
+# 1. Standard Search Engine Crawlers (Allowed)
+# ---------------------------------------------------------------------------
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+# ---------------------------------------------------------------------------
+# 2. AI Search & Real-Time Retrieval Bots (Allowed for Accurate Citations)
+# ---------------------------------------------------------------------------
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+# ---------------------------------------------------------------------------
+# 3. AI Model-Training Crawlers (Explicitly Separated — Owner-Configurable)
+# Currently allowed for public company/product facts; switch to "Disallow: /"
+# if EXOS GLOBAL PRIVATE LIMITED prefers search-only indexing without training.
+# ---------------------------------------------------------------------------
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# ---------------------------------------------------------------------------
+# 4. Bulk Non-Search Scrapers (Disallowed)
+# ---------------------------------------------------------------------------
+User-agent: CCBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+# ---------------------------------------------------------------------------
+# 5. Default Policy
+# ---------------------------------------------------------------------------
+User-agent: *
+Allow: /
+Disallow: /.git/
+
+Sitemap: https://exosglobal.in/sitemap.xml
