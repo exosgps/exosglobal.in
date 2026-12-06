@@ -33,20 +33,22 @@ Navigation & Software Division Website: https://exosgps.com/
 
 *Legacy Package Namespace Continuity:* Early EXOS Android/Wear OS apps (`com.ritym.exosgps`, `exos.ritym.watchout`, `exos.ritym.watchout.watchface`) retain their original Google Play package identifiers from founder studio RITYM Technologies so existing users receive uninterrupted Play Store updates under EXOS GLOBAL PRIVATE LIMITED.
 
-## 3. Flagship Hardware Datasheet: Model EXOS-25L29-T1
-- **Product Name:** EXOS GLOBAL OCuLink SFF-8611/8612 to PCIe 4.0 x16 eGPU Riser Kit (Type-1 Vertical M.2)
-- **Model / SKU:** EXOS-25L29-T1 / EXOS-OCL-M2-PCIE16X-6P-T1
+## 3. Flagship Hardware Datasheet & Retail Box: Model EXOS-X16OCLM2
+- **Generic Product Name:** OCuLink (SFF-8611/8612) M.2 to PCIe 4.0 x16 Riser Kit
+- **Retail Model Number:** EXOS-X16OCLM2 (Black)
+- **Catalog SKU / Legacy Ref:** EXOS-OCL-M2-PCIE16X-6P-T1 / EXOS-25L29-T1
 - **HSN Code:** 84733099
-- **PCB Revisions:** Riser `25-L29 Ver:1.1` (matte black RoHS, UL 94V-0); M.2 Adapter `M2-8612-270 Long` (vertical 90-degree port)
+- **PCB Markings:** Riser `25-L29 Ver:1.1` (matte black RoHS, UL 94V-0); M.2 Adapter `M2-8612-270` (vertical 90-degree SFF-8612 port)
 - **Host Interface:** M.2 Key-M NVMe (PCIe 4.0 / 3.0 x4). NOT compatible with M.2 SATA (B-Key) or M.2 Wi-Fi (A/E-Key).
 - **Throughput:** Native PCIe 4.0 x4 up to 64 Gbps (backward compatible with PCIe 3.0 x4 up to 32 Gbps).
-- **M.2 Lengths:** 2280 default; scored breakaway lines for 2260, 2242, and 2230.
+- **M.2 Adapter Variants (4 Form Factors):** Type-2280 (80 x 22 mm), Type-2260 (60 x 22 mm), Type-2242 (42 x 22 mm), Type-2230 (30 x 22 mm). One M.2 adapter is included per retail box (size as ticked at packing on Front Panel, Back PACK DETAILS, and Bottom Spine).
 - **Cable:** 500 mm (50 cm) nylon-braided OCuLink SFF-8611 to SFF-8611 with active metal locking latches.
 - **Power Requirements:** Side-entry ATX 6-pin 12V input with 3x 270uF 16V solid capacitors, 10uH shielded inductor, dual blue diagnostic LEDs (12V & 3.3V). Requires external desktop ATX PSU (GPU and PSU not included). NOT hot-pluggable — power off both host and PSU before connecting/disconnecting.
-- **Dimensions & Weight:** Riser 139.5 x 51.8 x 18.6 mm (4 pre-installed magnetic feet); M.2 card 80.0 x 22.0 mm; Retail box 230 x 140 x 30 mm (net ~140 g, gross 174 g).
+- **Dimensions & Retail Packaging:** Riser 139.5 x 51.8 x 18.6 mm (4 pre-installed magnetic feet); Retail box 230 x 140 x 30 mm (Straight Tuck-End 350–400 GSM matte lamination + Spot UV; net ~140 g, gross 174 g); affixed 4 x 3 in (101.6 x 76.2 mm) Product & Importer Information thermal label; back-panel setup QR code pointing to https://exosglobal.in/products/oculink-pcie-riser.html; dynamic PACK DETAILS fields for S/N, M.2 TYPE tick, and stamped MFG. MM/YYYY.
+- **Net Quantity & Printed M.R.P.:** 1 Set (1 N) | Printed M.R.P.: INR 12,999.00 (Inclusive of all taxes).
 - **OS Support:** Driver-free hardware PCIe link on Windows 11/10/8.1 (64-bit) and Linux Kernel 4.3+.
-- **Kit Contents (5 items):** PCIe 4.0 x16 riser board, Type-1 M.2 Key-M adapter with edge cap, 50 cm SFF-8611 braided locking cable, 2x mounting screws, mini Phillips screwdriver.
-- **Origin & Compliance:** Country of Origin: China; Hardware Compliance: RoHS, UL 94V-0 PCB, WEEE; Imported & Marketed in India by EXOS GLOBAL PRIVATE LIMITED.
+- **Kit Contents (5 items):** 1x PCIe 4.0 x16 riser board (magnetic feet), 1x M.2 Key-M adapter (size as ticked), 1x 50 cm SFF-8611 braided locking cable, 2x M.2 mounting screws, 1x mini Phillips screwdriver.
+- **Origin & Compliance Marks:** Country of Origin: China; Printed Marks: RoHS, UL 94V-0, WEEE (e-waste recycling), PAP 21 (recyclable paperboard); Imported & Marketed in India by EXOS GLOBAL PRIVATE LIMITED.
 
 ## 4. Policies & Verification Summary
 - **Warranty:** 7-day replacement guarantee from delivery for manufacturing defects, DOA units, or missing kit items (https://exosglobal.in/warranty.html).

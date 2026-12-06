@@ -32,10 +32,12 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Interactive technical diagram tabs on the OCuLink Datasheet page
-  const tabs = document.querySelectorAll(".diagram-tab");
-  const panes = document.querySelectorAll(".diagram-pane");
-  if (tabs.length && panes.length) {
+  // Scoped interactive tabs (supports multiple independent showcase / blueprint panels per page)
+  const tabContainers = document.querySelectorAll("[data-tab-group]");
+  const bindTabGroup = (root) => {
+    const tabs = root.querySelectorAll(".diagram-tab");
+    const panes = root.querySelectorAll(".diagram-pane");
+    if (!tabs.length || !panes.length) return;
     tabs.forEach((tab) => {
       tab.addEventListener("click", () => {
         const key = tab.dataset.tab;
@@ -48,6 +50,72 @@ document.addEventListener("DOMContentLoaded", () => {
           p.classList.toggle("active", p.dataset.pane === key);
         });
       });
+    });
+  };
+  if (tabContainers.length) {
+    tabContainers.forEach(bindTabGroup);
+  } else {
+    bindTabGroup(document);
+  }
+
+  // Accessible click-to-zoom lightbox for retail box and packaging label imagery
+  const zoomTriggers = document.querySelectorAll("[data-lightbox-src]");
+  if (zoomTriggers.length) {
+    const backdrop = document.createElement("div");
+    backdrop.className = "lightbox-backdrop";
+    backdrop.setAttribute("role", "dialog");
+    backdrop.setAttribute("aria-modal", "true");
+    backdrop.setAttribute("aria-label", "Expanded product image preview");
+
+    const dialog = document.createElement("div");
+    dialog.className = "lightbox-dialog";
+
+    const closeBtn = document.createElement("button");
+    closeBtn.type = "button";
+    closeBtn.className = "lightbox-close";
+    closeBtn.setAttribute("aria-label", "Close preview");
+    closeBtn.textContent = "×";
+
+    const imgEl = document.createElement("img");
+    imgEl.className = "lightbox-img";
+    imgEl.alt = "";
+
+    const captionEl = document.createElement("p");
+    captionEl.className = "lightbox-caption";
+
+    dialog.appendChild(closeBtn);
+    dialog.appendChild(imgEl);
+    dialog.appendChild(captionEl);
+    backdrop.appendChild(dialog);
+    document.body.appendChild(backdrop);
+
+    let lastFocused = null;
+    const closeLightbox = () => {
+      backdrop.classList.remove("open");
+      document.body.style.overflow = "";
+      if (lastFocused) lastFocused.focus();
+    };
+
+    zoomTriggers.forEach((trigger) => {
+      trigger.addEventListener("click", () => {
+        lastFocused = trigger;
+        imgEl.src = trigger.dataset.lightboxSrc;
+        imgEl.alt = trigger.dataset.lightboxAlt || "EXOS GLOBAL product preview";
+        captionEl.textContent = trigger.dataset.lightboxCaption || imgEl.alt;
+        backdrop.classList.add("open");
+        document.body.style.overflow = "hidden";
+        closeBtn.focus();
+      });
+    });
+
+    closeBtn.addEventListener("click", closeLightbox);
+    backdrop.addEventListener("click", (e) => {
+      if (e.target === backdrop) closeLightbox();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && backdrop.classList.contains("open")) {
+        closeLightbox();
+      }
     });
   }
 

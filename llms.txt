@@ -14,7 +14,7 @@
 ## Key Pages
 - [Corporate Overview](https://exosglobal.in/): Company overview, divisions, verified specifications, and contact desk.
 - [About EXOS GLOBAL PRIVATE LIMITED](https://exosglobal.in/about.html): Corporate registration, leadership, brand ownership, and independent registry verification steps.
-- [EXOS-25L29-T1 OCuLink PCIe 4.0 x16 eGPU Riser Datasheet](https://exosglobal.in/products/oculink-pcie-riser.html): Electrical, mechanical, compatibility, power safety, and 5-piece bill of materials.
+- [EXOS-X16OCLM2 OCuLink PCIe 4.0 x16 eGPU Riser Datasheet & Setup Guide](https://exosglobal.in/products/oculink-pcie-riser.html): Electrical, mechanical, M.2 Type-2280/2260/2242/2230 variants, retail box authenticity verification, Legal Metrology info label, setup guide, and 5-item bill of materials.
 - [Product Documentation Hub](https://exosglobal.in/docs.html): Datasheets, compatibility checklists, and links to EXOS GPS field manuals.
 - [Frequently Asked Questions](https://exosglobal.in/faq.html): Verified answers covering M.2 Key-M compatibility, ATX 6-pin power, GST invoicing, and warranty.
 - [Contact Us](https://exosglobal.in/contact.html): Bengaluru technical desk, B2B GST procurement, and Grievance Officer.
