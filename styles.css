@@ -5,8 +5,8 @@
    ========================================================================== */
 
 :root {
-  --primary: #0284c7;
-  --primary-dark: #0369a1;
+  --primary: #0369a1;
+  --primary-dark: #075985;
   --primary-light: #e0f2fe;
   --sky: #38bdf8;
   --navy: #0f172a;
@@ -55,7 +55,7 @@ body {
 }
 
 a { color: inherit; text-decoration: none; transition: all 0.2s ease; }
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 .mono { font-family: var(--font-mono); }
 
 section[id] { scroll-margin-top: 96px; }
@@ -63,8 +63,9 @@ section[id] { scroll-margin-top: 96px; }
 /* ---------- Top Corporate Utility Bar (Matches exosgps.com) ---------- */
 .top-corp-bar {
   background-color: var(--navy-deep);
-  color: var(--text-light);
+  color: #cbd5e1;
   font-size: 0.8rem;
+  min-height: 36px;
   padding: 8px 24px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
@@ -325,7 +326,7 @@ section[id] { scroll-margin-top: 96px; }
   display: grid;
   grid-template-columns: 1.06fr 0.94fr;
   gap: 52px;
-  align-items: center;
+  align-items: start;
 }
 
 .hero-badge {
@@ -764,7 +765,7 @@ section[id] { scroll-margin-top: 96px; }
   display: grid;
   grid-template-columns: 1.05fr 0.95fr;
   gap: 44px;
-  align-items: center;
+  align-items: start;
 }
 
 .diagram-tabs {
@@ -804,7 +805,7 @@ section[id] { scroll-margin-top: 96px; }
   padding: 22px 26px;
 }
 
-.notice-box h4 {
+.notice-box h3, .notice-box h4 {
   color: #92400e;
   font-size: 1.02rem;
   margin-bottom: 10px;
@@ -944,14 +945,14 @@ section[id] { scroll-margin-top: 96px; }
   flex-wrap: wrap;
   gap: 12px;
   font-size: 0.82rem;
-  color: #64748b;
+  color: #94a3b8;
 }
 
 .footer-reg {
   margin-top: 12px;
   font-family: var(--font-mono);
   font-size: 0.74rem;
-  color: #64748b;
+  color: #94a3b8;
   line-height: 1.65;
 }
 
@@ -1323,6 +1324,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .packaging-card-media.label-bg img {
   max-height: 300px;
   width: auto;
+  height: auto;
   margin: 0 auto;
   border-radius: 6px;
 }
